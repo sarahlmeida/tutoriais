@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#E8062F" />
+  <title>Tutoriais ETECC Telecom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <main class="viewport">
+    <div class="app-shell" id="appShell">
+
+      <!-- TELA 0: HOME (TUTORIAIS) -->
+      <section class="screen screen--active" id="screenHome" aria-label="Menu de Tutoriais">
+        <div class="home-content">
+          <h1 class="brand-title">Tutoriais</h1>
+          <div class="brand-logo-wrap">
+            <img src="assets/logo-etecc.png?v=2" alt="ETECC Telecom" class="brand-logo" />
+          </div>
+
+          <nav class="menu-list" aria-label="Lista de tutoriais">
+            <button type="button" class="menu-btn" data-tutorial="wifi">
+              <span>Conectar na rede Wi-Fi</span>
+              <svg class="menu-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="menu-btn" data-coming-soon="Ativar dados móveis">
+              <span>Ativar dados móveis</span>
+              <svg class="menu-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="menu-btn" data-coming-soon="Configurar APN – chip ETECC">
+              <span>Configurar APN – chip ETECC</span>
+              <svg class="menu-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="menu-btn" data-coming-soon="Desativar modo avião">
+              <span>Desativar modo avião</span>
+              <svg class="menu-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </nav>
+        </div>
+      </section>
+
+      <!-- TELA 1: INTRO WI-FI -->
+      <section class="screen" id="screenIntro" aria-label="Introdução Conectar na rede Wi-Fi" aria-hidden="true">
+        <header class="top-bar">
+          <button type="button" class="icon-btn" id="btnIntroBack" aria-label="Voltar para Tutoriais">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Tutoriais</span>
+          </button>
+          <img src="assets/logo-etecc.png?v=2" alt="ETECC" class="top-bar__logo" />
+        </header>
+
+        <div class="intro-content">
+          <h2 class="intro-title">Conectar na rede Wi-Fi</h2>
+
+          <div class="version-tabs version-tabs--grid" role="tablist" aria-label="Escolha a versão do aparelho">
+            <button type="button" class="version-tab version-tab--active" role="tab" aria-selected="true" data-platform="samsung">
+              Versão Samsung
+            </button>
+            <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="ios">
+              Versão iOS (iPhone)
+            </button>
+            <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="motorola">
+              Versão Motorola
+            </button>
+            <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="xiaomi">
+              Versão Xiaomi
+            </button>
+          </div>
+
+          <p class="intro-desc">
+            Aprenda a conectar o seu celular a uma rede Wi-Fi para poder utilizar a internet sem consumir seus dados móveis.
+          </p>
+
+          <button type="button" class="audio-btn audio-btn--intro" id="btnSpeakIntro" aria-label="Ouvir explicação da introdução">
+            <svg class="audio-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5L6 9H2v6h4l5 4V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span class="audio-btn__label">Ouvir explicação</span>
+          </button>
+
+          <button type="button" class="cta-step-btn" id="btnStartSteps">
+            <span>Primeiro passo</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="intro-preview-wrap" id="introPhoneTrigger" role="button" tabindex="0" aria-label="Iniciar primeiro passo">
+            <div class="phone-mockup phone-mockup--preview">
+              <img id="introPreviewImg" src="assets/print-01-home.webp?v=2" alt="Tela inicial do celular" class="phone-mockup__img" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TELA 2..9: PASSOS DO TUTORIAL -->
+      <section class="screen" id="screenStep" aria-label="Passo do tutorial" aria-hidden="true">
+        <header class="top-bar">
+          <button type="button" class="icon-btn" id="btnStepBack" aria-label="Voltar">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Voltar</span>
+          </button>
+
+          <span class="step-counter" id="stepCounter">Passo 1 de 8</span>
+
+          <button type="button" class="icon-btn icon-btn--home" id="btnStepHome" aria-label="Ir para o início">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </header>
+
+        <div class="version-tabs version-tabs--compact" role="tablist" aria-label="Alternar versão do tutorial">
+          <button type="button" class="version-tab version-tab--active" role="tab" aria-selected="true" data-platform="samsung">
+            Samsung
+          </button>
+          <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="ios">
+            iOS
+          </button>
+          <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="motorola">
+            Motorola
+          </button>
+          <button type="button" class="version-tab" role="tab" aria-selected="false" data-platform="xiaomi">
+            Xiaomi
+          </button>
+        </div>
+
+        <div class="progress-dots" id="progressDots" role="tablist" aria-label="Progresso dos passos"></div>
+
+        <div class="step-body" id="stepBody">
+          <h2 class="step-title" id="stepTitle">Primeiro passo</h2>
+
+          <div class="phone-stage">
+            <div class="phone-mockup" id="phoneMockup">
+              <img id="stepScreenshot" src="assets/print-01-home.webp?v=2" alt="Captura de tela do passo" class="phone-mockup__img" />
+
+              <!-- Destaque (Elipse ou Retângulo vermelho dos slides) -->
+              <div class="highlight-box" id="highlightBox" aria-hidden="true"></div>
+
+              <!-- Rastro de deslize (apenas Passo 1) -->
+              <div class="swipe-trail" id="swipeTrail" aria-hidden="true">
+                <svg viewBox="0 0 24 48">
+                  <path d="M12 42V8M5 15l7-7 7 7" fill="none" stroke="#E8062F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+
+              <!-- Ondulação de toque no alvo -->
+              <div class="tap-ripple" id="tapRipple" aria-hidden="true"></div>
+
+              <!-- Área clicável interativa para avançar tocando no print -->
+              <button type="button" class="phone-hotspot" id="phoneHotspot" aria-label="Avançar para o próximo passo"></button>
+
+              <!-- Dedinho animado (dedo_1.png) -->
+              <img src="assets/dedo_1.png?v=2" alt="" class="finger-pointer" id="fingerPointer" aria-hidden="true" />
+            </div>
+          </div>
+
+          <p class="step-instruction" id="stepInstruction"></p>
+
+          <button type="button" class="audio-btn" id="btnSpeakStep" aria-label="Ouvir explicação deste passo">
+            <svg class="audio-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M11 5L6 9H2v6h4l5 4V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span class="audio-btn__label">Ouvir explicação</span>
+          </button>
+        </div>
+
+        <footer class="step-footer">
+          <button type="button" class="nav-btn nav-btn--secondary" id="btnPrevStep">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Anterior</span>
+          </button>
+
+          <button type="button" class="nav-btn nav-btn--primary" id="btnNextStep">
+            <span id="btnNextLabel">Próximo</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </footer>
+      </section>
+
+      <!-- MODAL: EM BREVE / CONCLUSÃO -->
+      <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <div class="modal-badge" id="modalBadge">ETECC</div>
+          <h3 class="modal-title" id="modalTitle">Tutorial em breve</h3>
+          <p class="modal-text" id="modalText"></p>
+          <button type="button" class="modal-btn" id="btnCloseModal">Entendi</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="app.js?v=7"></script>
+</body>
+</html>
